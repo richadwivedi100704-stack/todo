@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #d8c5f5, #fce4ec);
+    padding: 25px;
+}
+
+.main-box {
+    display: flex;
+    width: 950px;
+    min-height: 570px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px #8b72a455;
+}
+
+.left {
+    width: 32%;
+    background: #e5d5fa;
+    padding: 35px 20px;
+    text-align: center;
+    color: #4b3370;
+}
+
+.left h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.illustration {
+    font-size: 110px;
+    margin: 65px 0 20px;
+}
+
+.left h2 {
+    margin-bottom: 12px;
+}
+
+.right {
+    flex: 1;
+    padding: 40px;
+}
+
+.right h1 {
+    color: #49316d;
+    font-size: 32px;
+}
+
+.right > p {
+    color: #9276aa;
+    margin: 10px 0 30px;
+}
+
+.input-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 2px solid #eadcf5;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+button {
+    border: none;
+    background: #8862c5;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6845a5;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    background: #f0e8f8;
+    color: #6845a5;
+}
+
+.filters button.active {
+    background: #8862c5;
+    color: white;
+}
+
+#taskList {
+    list-style: none;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    margin-bottom: 12px;
+    background: #faf6ff;
+    border: 1px solid #eadcf5;
+    border-radius: 13px;
+}
+
+.task input {
+    width: 18px;
+    height: 18px;
+    accent-color: #8862c5;
+    cursor: pointer;
+}
+
+.task span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #49316d;
+}
+
+.task.done span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.delete {
+    background: #f4dce9;
+    color: #ad557e;
+    padding: 8px 12px;
+}
+
+.bottom {
+    margin-top: 30px;
+    color: #7953aa;
+}
+
+.bar {
+    height: 12px;
+    background: #eee4f7;
+    border-radius: 20px;
+    margin: 12px 0 25px;
+    overflow: hidden;
+}
+
+#fill {
+    width: 0%;
+    height: 100%;
+    background: #8862c5;
+    transition: 0.4s;
+}
+
+.bottom h3:last-child {
+    text-align: right;
+}
+
+@media(max-width: 700px) {
+    .main-box {
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .illustration {
+        margin: 20px 0;
+    }
+
+    .right {
+        padding: 25px 18px;
+    }
+}

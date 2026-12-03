@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-box">
+
+    <div class="left">
+        <h1>TaskBloom ♡</h1>
+        <p>Plan • Organize • Achieve</p>
+
+        <div class="illustration">🌸</div>
+
+        <h2>You've got this!</h2>
+        <p>Small steps create big changes ✨</p>
+    </div>
+
+    <div class="right">
+
+        <h1>✨ My To-Do List</h1>
+        <p>Make today productive!</p>
+
+        <div class="input-area">
+            <input type="text" id="taskInput"
+            placeholder="Add a new task...">
+
+            <button onclick="addTask()">+ Add</button>
+        </div>
+
+        <div class="filters">
+            <button onclick="filterTasks('all')">All</button>
+            <button onclick="filterTasks('pending')">Pending</button>
+            <button onclick="filterTasks('completed')">Completed</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <div class="bottom">
+            <h3 id="progress">0% Completed</h3>
+            <div class="bar">
+                <div id="fill"></div>
+            </div>
+            <h3>Keep Going... ♡</h3>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
